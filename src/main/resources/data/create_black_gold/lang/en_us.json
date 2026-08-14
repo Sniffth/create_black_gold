@@ -1,0 +1,4 @@
+{
+  "death.attack.create_black_gold.acid": "%1$s dissolved in sulfuric acid",
+  "death.attack.create_black_gold.acid.player": "%1$s dissolved in sulfuric acid while trying to escape from %2$s"
+}

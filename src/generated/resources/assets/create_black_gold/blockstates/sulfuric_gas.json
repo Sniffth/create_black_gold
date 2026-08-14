@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "create_black_gold:block/sulfuric_gas"
+    }
+  }
+}

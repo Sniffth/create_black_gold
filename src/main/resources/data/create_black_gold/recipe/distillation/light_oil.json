@@ -1,0 +1,29 @@
+{
+  "type": "create_black_gold:distillation",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 100,
+      "fluid": "create_black_gold:light_oil"
+    }
+  ],
+  "results": [
+    {
+      "amount": 75,
+      "id": "create_black_gold:sulfuric_light_fuel"
+    },
+    {
+      "amount": 40,
+      "id": "create_black_gold:sulfuric_heavy_fuel"
+    },
+    {
+      "amount": 50,
+      "id": "create_black_gold:sulfuric_naphtha"
+    },
+    {
+      "amount": 80,
+      "id": "create_black_gold:sulfuric_gas"
+    }
+  ],
+  "heat_requirement": "heated"
+}
